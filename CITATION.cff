@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "Internacional"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "López Sánchez"
+    given-names: "María José"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Brotons Muro"
+    given-names: "Luis Francisco"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Riera Andrés"
+    given-names: "Javier"
+    affiliation: "Universidad Miguel Hernández de Elche"
+doi: "10.5281/zenodo.24803399"
+version: "1.0.0"
+date-released: "2026-12-04"
+url: "https://fborrasumh.github.io/internacional/"
+repository-code: "https://github.com/fborrasumh/internacional"
+license: MIT
