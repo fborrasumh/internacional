@@ -46,7 +46,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F. y López Sánchez, M. y Brotons Muro, L. y Riera Andrés, J. (2026). *Internacional* (v1.0.0) [Software]. DOI: [10.5281/zenodo.24803399](https://doi.org/10.5281/zenodo.24803399)
+Borrás Rocher, F. y López Sánchez, M. y Brotons Muro, L. y Riera Andrés, J. (2026). *Internacional* (v1.0.1) [Software]. DOI: [10.5281/zenodo.24803399](https://doi.org/10.5281/zenodo.24803399)
 
 ## Licencia
 
