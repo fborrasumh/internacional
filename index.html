@@ -645,9 +645,8 @@ input[type=range]{width:100%;accent-color:var(--brasa);min-height:32px}
 
 <!-- 7 · PROFESORADO (sección) -->
 <section class="screen" data-step="7">
-  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-users"/></svg></div><div><h2 data-i18n="Profesorado">Profesorado</h2><p class="sh-lede" data-i18n="prof.lede">Alineación de la guía docente con la app, hallazgos de su análisis, analítica de las preguntas a partir de los ficheros anónimos del alumnado y exportación del banco a Moodle.</p></div></header>
+  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-users"/></svg></div><div><h2 data-i18n="Profesorado">Profesorado</h2><p class="sh-lede" data-i18n="prof.lede">Alineación de la guía docente con la app, analítica de las preguntas a partir de los ficheros anónimos del alumnado y exportación del banco a Moodle.</p></div></header>
   <div class="card"><h3 data-i18n="Alineación: resultados de aprendizaje, evaluación y actividades">Alineación: resultados de aprendizaje, evaluación y actividades</h3><div class="table-wrap" id="alinBox"></div></div>
-  <div class="card"><h3 data-i18n="Hallazgos del análisis de la guía docente">Hallazgos del análisis de la guía docente</h3><ul class="ei-ul" id="autopsiaBox"></ul></div>
   <div class="card"><h3 data-i18n="Analítica de las preguntas">Analítica de las preguntas</h3><p class="help" data-i18n="prof.analitica">Carga los ficheros anónimos que te entregue el alumnado (puedes seleccionar varios a la vez). Se procesan en este navegador: no sale nada. Las propuestas son orientativas: tú decides qué cambiar.</p><div class="actions"><label class="btn btn-ghost" for="fileAnon"><svg class="i"><use href="#i-upload"/></svg><span data-i18n="Cargar ficheros del alumnado">Cargar ficheros del alumnado</span></label><input type="file" id="fileAnon" accept=".json,application/json" multiple class="ei-file"><button class="btn btn-ghost" id="btnAnaDemo" type="button" data-i18n="Probar con datos ficticios">Probar con datos ficticios</button></div><div id="anaBox"></div></div>
   <div class="card"><h3 data-i18n="Exportar el banco de preguntas">Exportar el banco de preguntas</h3><p class="help" data-i18n="prof.export">En el idioma activo, con la penalización de la guía (−33,3 % por respuesta incorrecta).</p><div class="actions"><button class="btn btn-ghost" id="btnGift" type="button">Moodle GIFT</button><button class="btn btn-ghost" id="btnXml" type="button">Moodle XML</button><button class="btn btn-word" id="btnBancoWord" type="button"><svg class="i"><use href="#i-doc"/></svg>Word</button></div></div>
   <div class="card"><h3 data-i18n="Investigar con estos datos">Investigar con estos datos</h3><div data-i18n="prof.inv"><p>La app genera datos; no produce por sí sola evidencia publicable. Para publicar hacen falta la aprobación del comité de ética de la universidad (en la UMH, la Oficina de Evaluación de Proyectos), el consentimiento informado del alumnado y el cumplimiento del RGPD; idealmente, un diseño preregistrado con grupo de comparación.</p><p>Diccionario de datos del fichero anónimo: <code>seudonimo</code> (aleatorio, generado en el navegador), <code>fecha</code>, y <code>eventos</code> con <code>item</code>, <code>ra</code>, <code>ok</code> (acierto), <code>sel</code> (opción elegida), <code>blanco</code> (dejada en blanco en el simulacro), <code>seg</code> (seguridad 1-3), <code>ms</code> (tiempo), <code>diag</code> y <code>sim</code> (si viene del diagnóstico o del simulacro) y <code>t</code> (marca de tiempo). No contiene nombres ni textos.</p></div></div>
@@ -1519,9 +1518,8 @@ const I18N = {
     "Zona del profesorado": "Teaching staff area",
     "prof.link": "Alignment with the guide, question analytics and export to Moodle.",
     "Profesorado": "Teaching staff",
-    "prof.lede": "Alignment of the course guide with the app, findings of its analysis, question analytics from students’ anonymous files and export of the bank to Moodle.",
+    "prof.lede": "Alignment of the course guide with the app, question analytics from students’ anonymous files and export of the bank to Moodle.",
     "Alineación: resultados de aprendizaje, evaluación y actividades": "Alignment: learning outcomes, assessment and activities",
-    "Hallazgos del análisis de la guía docente": "Findings from the analysis of the course guide",
     "Analítica de las preguntas": "Question analytics",
     "prof.analitica": "Load the anonymous files the students give you (you can select several at once). They are processed in this browser: nothing leaves it. The suggestions are indicative: you decide what to change.",
     "Cargar ficheros del alumnado": "Load student files",
@@ -1648,9 +1646,8 @@ const I18N = {
     "Zona del profesorado": "Área dos docentes",
     "prof.link": "Alinhamento com o guia, analítica das perguntas e exportação para o Moodle.",
     "Profesorado": "Docentes",
-    "prof.lede": "Alinhamento do guia docente com a app, conclusões da sua análise, analítica das perguntas a partir dos ficheiros anónimos dos estudantes e exportação do banco para o Moodle.",
+    "prof.lede": "Alinhamento do guia docente com a app, analítica das perguntas a partir dos ficheiros anónimos dos estudantes e exportação do banco para o Moodle.",
     "Alineación: resultados de aprendizaje, evaluación y actividades": "Alinhamento: resultados de aprendizagem, avaliação e atividades",
-    "Hallazgos del análisis de la guía docente": "Conclusões da análise do guia docente",
     "Analítica de las preguntas": "Analítica das perguntas",
     "prof.analitica": "Carregue os ficheiros anónimos que os estudantes lhe entregarem (pode selecionar vários de uma vez). São processados neste navegador: nada sai. As propostas são orientativas: decide o que mudar.",
     "Cargar ficheros del alumnado": "Carregar ficheiros dos estudantes",
@@ -1774,17 +1771,6 @@ const TEMAS = [
   {u: 'U1', tipo: 'P', n: 'Análisis comparativo de las Balanzas de Pagos de España en los últimos años', ra: ['RA03']},
   {u: 'U1', tipo: 'P', n: 'Interpretación de la situación económica internacional a través del análisis de las Balanzas de pagos de diferentes países', ra: ['RA03']},
   {u: 'U3', tipo: 'P', n: 'Caso práctico: Trabajo en grupo de la elección de una estrategia de internacionalización de una empresa', ra: ['RA05']}
-];
-
-/* Hallazgos de la autopsia de la guía (para el panel del profesorado). `p` = página de la guía. */
-const AUTOPSIA = [
-  {p: '9-10', k: ['El 80 % de la nota es un test de 20 preguntas que, según la propia guía, sondea «objetivos de memoria»; los RA03 y RA05 piden interpretar y elaborar.', 'The test (80 % of the grade, 20 questions) probes “memory objectives” according to the guide itself; LO03 and LO05 ask students to interpret and draw up.', 'O teste (80 % da nota, 20 perguntas) avalia «objetivos de memória» segundo o próprio guia; os RA03 e RA05 pedem interpretar e elaborar.']},
-  {p: '9 / 10', k: ['La p. 9 anuncia «otros componentes del examen» de nivel superior; la p. 10 describe solo el test. También se cita un «examen parcial» que no se define.', 'Page 9 announces higher-level “other components of the exam”; page 10 describes only the test. A “partial exam” is also mentioned but not defined.', 'A p. 9 anuncia «outros componentes do exame» de nível superior; a p. 10 descreve apenas o teste. Também se cita um «exame parcial» que não é definido.']},
-  {p: '6-7', k: ['El cronograma suma 60 horas (15 × 4) y 0 horas autónomas, frente a 150-180 horas de 6 ECTS.', 'The schedule adds up to 60 hours (15 × 4) and 0 independent hours, against 150-180 hours for 6 ECTS.', 'O cronograma soma 60 horas (15 × 4) e 0 horas autónomas, face a 150-180 horas de 6 ECTS.']},
-  {p: '10', k: ['Las actitudes (asistencia, participación) se evalúan, pero no tienen peso declarado.', 'Attitudes (attendance, participation) are assessed but have no declared weight.', 'As atitudes (assiduidade, participação) são avaliadas, mas não têm peso declarado.']},
-  {p: '3-4', k: ['Verbos poco observables en los RA («comprender», «identificar», «reconocer»). Se proponen versiones medibles.', 'Hardly observable verbs in the LOs (“understand”, “identify”, “recognise”). Measurable versions are proposed.', 'Verbos pouco observáveis nos RA («compreender», «identificar», «reconhecer»). Propõem-se versões mensuráveis.']},
-  {p: '5, 7-8', k: ['Bibliografía de 1998-2007 y casos de práctica de 2003-2005 (Cancún, ampliación de 2004, textil chino). Enlaces sin URL y erratas («Boing», «otrso», «Sistema Económico Internacional (SMI)»).', 'Bibliography from 1998-2007 and practical cases from 2003-2005 (Cancún, 2004 enlargement, Chinese textiles). Links without URLs and typos (“Boing”, “otrso”, “Sistema Económico Internacional (SMI)”).', 'Bibliografia de 1998-2007 e casos práticos de 2003-2005 (Cancún, alargamento de 2004, têxtil chinês). Ligações sem URL e gralhas («Boing», «otrso», «Sistema Económico Internacional (SMI)»).']},
-  {p: '—', k: ['Accesibilidad y adaptaciones: no consta.', 'Accessibility and adjustments: not stated.', 'Acessibilidade e adaptações: não consta.']}
 ];
 
 /* ── BANCO DE ÍTEMS (borrador para revisión del profesorado) ──
@@ -2713,7 +2699,6 @@ function pintaProf() {
   const lab = {RA01: L('Trilema', 'Trilemma', 'Trilema'), RA02: '—', RA03: L('Balanza de pagos', 'Balance of payments', 'Balança de pagamentos'), RA04: L('Arancel y cuota', 'Tariff and quota', 'Tarifa e quota'), RA05: L('Plan + Incoterms', 'Plan + Incoterms', 'Plano + Incoterms')};
   const ev = {RA01: L('Test', 'Test', 'Teste'), RA02: L('Test', 'Test', 'Teste'), RA03: L('Test; prácticas (sin peso propio)', 'Test; practicals (no weight of its own)', 'Teste; práticas (sem peso próprio)'), RA04: L('Test', 'Test', 'Teste'), RA05: L('Solo prácticas (20 %); el test no mide «elaborar»', 'Practicals only (20 %); the test does not measure “draw up”', 'Só práticas (20 %); o teste não mede «elaborar»')};
   $('alinBox').innerHTML = `<table><thead><tr><th>RA</th><th>${esc(L('Texto de la guía', 'Guide text', 'Texto do guia'))}</th><th>${esc(L('Versión medible propuesta', 'Proposed measurable version', 'Versão mensurável proposta'))}</th><th>${esc(L('Unidades', 'Units', 'Unidades'))}</th><th>${esc(L('Evaluación en la guía', 'Assessment in the guide', 'Avaliação no guia'))}</th><th>${esc(L('Preguntas', 'Questions', 'Perguntas'))}</th><th>${esc(L('Simulador', 'Simulator', 'Simulador'))}</th></tr></thead><tbody>${RA.map(r => `<tr><td><b>${r.id}</b></td><td lang="es">${esc(r.lit)}</td><td>${esc(TR(r.medible))}</td><td>${r.u.join(', ')}</td><td>${esc(ev[r.id])}</td><td>${cuenta(ITEMS, i => i.ra === r.id)}</td><td>${esc(lab[r.id])}</td></tr>`).join('')}</tbody></table>`;
-  $('autopsiaBox').innerHTML = AUTOPSIA.map(a => `<li>${esc(TR(a.k))} <small class="muted">(${esc(L('p.', 'p.', 'p.'))} ${esc(a.p)})</small></li>`).join('');
   $('cienciaBox').innerHTML = CIENCIA.map(c => `<li><b>${esc(TR(c.slice(0, 3)))}.</b> ${esc(c[3])} <a href="https://doi.org/${c[4]}" target="_blank" rel="noopener">doi:${c[4]}</a></li>`).join('');
   pintaAna();
 }
